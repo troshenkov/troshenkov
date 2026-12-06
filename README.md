@@ -2,9 +2,10 @@
 Dmitry Troshenkov
 Bay Area.
 
-Long-time engineer — worked across infrastructure, backend, and a few
-small products. Took a break, came back to build.
+Long-time engineer, mostly infrastructure and backend.
+Right now I work on websites and servers for small businesses.
 
+Notes from the work: <a href="https://troshenkov.dev">troshenkov.dev</a>
 <a href="https://linkedin.com/in/troshenkov-d">linkedin.com/in/troshenkov-d</a>
 troshenkov.d@gmail.com
 </pre>
