@@ -3,7 +3,8 @@ Dmitry Troshenkov
 Bay Area.
 
 Long-time engineer, mostly infrastructure and backend.
-Right now I work on websites and servers for small businesses.
+Right now I run the servers, email, domains and websites
+small businesses depend on.
 
 Notes from the work: <a href="https://troshenkov.dev">troshenkov.dev</a>
 
